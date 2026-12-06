@@ -1,0 +1,39 @@
+{
+  "brand_name": "白泽·Oracle",
+  "date": "2026-12-06",
+  "topics": [
+    {
+      "index": 1,
+      "title": "扔给AI万行凌乱数据，三分钟洗出标准财报：Agent自动化清洗实测",
+      "template": "geek-tutorial",
+      "line1": "万行乱码",
+      "line2": "三秒对齐",
+      "sub": "拒绝无效加班从清洗数据开始",
+      "why_selected": "延续EP05成功逻辑，将抽象Agent能力落地为具体的‘财务数据对齐’，强结果对比符合高收藏特征。",
+      "image_prompt": "Cinematic shot of a split screen: left side shows chaotic matrix-like green code, right side shows a clean, glowing glass-morphism dashboard with neat charts and tables, photorealistic 8k.",
+      "script_30s": "一万两千行原始数据，全是乱码和错位。如果交给实习生，估计要通宵洗两天，最后还得我复核。我写了个Agent工作流，只要三个节点：第一个负责识别非标准字段，第二个自动关联历史财报模板，第三个进行数据一致性校验。三分钟后，一份可以直接套入模型的标准CSV就出来了。很多人觉得Agent离自己很远，其实它就是你最不知疲惫的数字临时工。与其花时间学那些没用的指令，不如花半小时搞清楚你的业务逻辑。评论区我把这套清洗逻辑的节点分布图发出来，大家自己照着搭。"
+    },
+    {
+      "index": 2,
+      "title": "实测3天封了4个号，我终于摸清了AI自动化互动的安全红线",
+      "template": "tech-fredtalk",
+      "line1": "实测封号",
+      "line2": "避坑指南",
+      "sub": "帮你省下价值五位数的试错成本",
+      "why_selected": "符合‘真实踩坑复盘’偏好，通过‘封号’这一严重结果作为Hook，建立专业且清醒的博主形象。",
+      "image_prompt": "A modern studio setting with a person silhouette against a dark background, highlighted by a red neon 'WARNING' sign reflecting on a glass table with several smartphones.",
+      "script_30s": "72小时，报废了4个矩阵号。这就是盲目搞全自动互动的下场。很多所谓的教程都在教你用Agent模拟人类回复，但他们没告诉你，大模型的API响应速度和固定的思维模式，在平台的风控算法面前就像在裸奔。我复盘了这几百条日志，发现关键不在于回复得像不像人，而在于Agent触发的频率分布。今天把这4个号换来的血泪教训总结成了三条红线：第一，绝对不要使用固定时间步长；第二，语义多样性权重必须调高。具体的安全参数建议，我已经整理在文档里，建议先点赞存下来，免得以后号没了才后悔。"
+    },
+    {
+      "index": 3,
+      "title": "每天省下3小时阅读：我用Agent把全网技术资讯喂进私有智囊团",
+      "template": "fintech-bloomberg",
+      "line1": "拒绝信息",
+      "line2": "无效内卷",
+      "sub": "建立一套只为你服务的智囊团",
+      "why_selected": "针对泛科技职场人的信息过载痛点，提供可感知的提效方案，符合‘硬核提效’受众定位。",
+      "image_prompt": "Close-up of a premium mechanical keyboard next to a large monitor showing a sophisticated knowledge graph mapping interconnected tech concepts, elegant blue and gold lighting.",
+      "script_30s": "每天面对200个公众号和50个海外博客，你是不是也习惯了只点收藏不点开？我现在的流程是：Agent每小时自动扫描我的订阅列表，先用长文本模型跑一遍共性分析，剔除掉那些互相洗稿的废话，只保留核心技术演进和真实案例，最后自动汇总成三分钟的语音摘要。在这个信息过剩的时代，筛选比吸收更重要。你不需要读完所有的文章，你需要的是一个懂你品味的过滤器。这套基于本地大模型的自动化过滤工作流已经跑通了，比起买那些包装出来的付费资讯，自己动手搭一个私有智囊团才是真硬核。"
+    }
+  ]
+}
