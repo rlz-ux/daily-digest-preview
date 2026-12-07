@@ -1,0 +1,125 @@
+{
+  "run_id": "s1-2026-12-07-baize_oracle-47745102361",
+  "client_id": "baize_oracle",
+  "brand_name": "白泽·Oracle",
+  "date": "2026-12-07",
+  "status": "PENDING_S1_REVIEW",
+  "dry_run": false,
+  "studio_root_rel": ".",
+  "selected_index": null,
+  "user_feedback": "",
+  "candidates": [
+    {
+      "index": 1,
+      "topic_type": "趋势快讯",
+      "title": "硅谷大厂正集体逃离云端？实测本地显存吞噬计划背后的算力真相",
+      "template": "geo-briefing",
+      "line1": "弃云转地",
+      "line2": "算力围城",
+      "sub": "硅谷顶级厂商正集体回归本地化部署",
+      "why_selected": "敏锐洞察AI基建从云端中心化向本地边缘端回归的战略大迁徙。",
+      "cover_hero": "topic_01/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_01/preview_30s.mp4",
+      "script_path": "topic_01/script_30s.txt",
+      "storyboard_path": "topic_01/storyboard_30s.md",
+      "timings_path": "topic_01/audio/word_timings.json",
+      "duration_s": 32.362,
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=geo-briefing | 类型=趋势快讯 | 动效=Remotion多段运镜+硬门禁]\n大家现在是不是还盯着云端算力跑分 | 0.25\n背后暗线在哪？ | 0.25\n真正的核心其实是底层核心数据主权 | 0.25\n硅谷顶级厂商们正集体向本地端回撤 | 0.25\n谁也不想把自家命门彻底交给云端方 | 0.25\n大家发现高性能显卡最近在疯狂涨价 | 0.25\n这账算不透分明就是在做战略性防守 | 0.25\n本地化部署是算力争夺中的最关键点 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-07/topic_01/preview_30s.mp4",
+          "video_duration_s": 32.3333,
+          "audio_duration_s": 32.361,
+          "delta_s": 0.0277,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 8,
+          "passed_sentences": 8,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0625,
+          "max_cer_norm": 0.125,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "topic_type": "痛点避坑",
+      "title": "喂了1万个Token没回响？实测Agent死循环如何掏空你的钱包",
+      "template": "tech-fredtalk",
+      "line1": "逻辑死环",
+      "line2": "余额蒸发",
+      "sub": "实测智能体逻辑嵌套如何导致Token溢出",
+      "why_selected": "直击开发者与AI用户最心痛的费用损耗问题，提供极具价值的避坑实操。",
+      "cover_hero": "topic_02/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_02/preview_30s.mp4",
+      "script_path": "topic_02/script_30s.txt",
+      "storyboard_path": "topic_02/storyboard_30s.md",
+      "timings_path": "topic_02/audio/word_timings.json",
+      "duration_s": 35.84,
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=tech-fredtalk | 类型=痛点避坑 | 动效=Remotion多段运镜+硬门禁]\n你的智能体是不是跑着跑着就装死 | 0.25\n先别急着埋怨那个大模型的智商不行 | 0.25\n核心问题出在逻辑嵌套形成的死循环 | 0.25\n咱们把后台的报错日志拆开仔细算账 | 0.25\n你以为正在提效其实后台在疯狂烧钱 | 0.25\n无效重试却拿不到哪怕一个具体结果 | 0.25\n这种逻辑陷阱正在悄悄毁掉你的项目 | 0.25\n赶紧手动关掉这几个高风险的开关吧 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-07/topic_02/preview_30s.mp4",
+          "video_duration_s": 35.8333,
+          "audio_duration_s": 35.828,
+          "delta_s": 0.0053,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 8,
+          "passed_sentences": 8,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0428,
+          "max_cer_norm": 0.125,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "topic_type": "观点深度",
+      "title": "别被AI视频的外壳骗了：为什么拿几张图拼凑出的自媒体没有未来",
+      "template": "fintech-bloomberg",
+      "line1": "视觉过载",
+      "line2": "叙事崩盘",
+      "sub": "深度拆解AI视频留存率断崖下滑的底层逻辑",
+      "why_selected": "针对当前泛滥的AI低质视频现象进行深度反思，建立行业审美红线。",
+      "cover_hero": "topic_03/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_03/preview_30s.mp4",
+      "script_path": "topic_03/script_30s.txt",
+      "storyboard_path": "topic_03/storyboard_30s.md",
+      "timings_path": "topic_03/audio/word_timings.json",
+      "duration_s": 34.218,
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=fintech-bloomberg | 类型=观点深度 | 动效=Remotion多段运镜+硬门禁]\n现在的AI视频画面，确实被做得越来越漂亮 | 0.25\n但你家账号的留存率，却在疯狂暴跌 | 0.25\n为什么？ | 0.25\n真正的暗线是，用户的审美已经彻底过载 | 0.25\n说白了，这种塑料感大家早就看腻了 | 0.25\n实质的内容逻辑，被视觉糖衣给彻底掩盖 | 0.25\n这才是做自媒体，最最致命的商业化死胡同 | 0.25\n赶紧丢掉花哨包装，回归最扎实的叙事核心 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-07/topic_03/preview_30s.mp4",
+          "video_duration_s": 34.1333,
+          "audio_duration_s": 34.218,
+          "delta_s": 0.0847,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 8,
+          "passed_sentences": 8,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0679,
+          "max_cer_norm": 0.1429,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-07T12:02:07.437642+08:00"
+}
