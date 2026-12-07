@@ -1,0 +1,39 @@
+{
+  "brand_name": "白泽·Oracle",
+  "date": "2026-12-07",
+  "topics": [
+    {
+      "index": 1,
+      "title": "抛弃机械式复制粘贴：我用Agent接管14个网页后台，效率提升8倍",
+      "template": "geek-tutorial",
+      "line1": "自动化接管",
+      "line2": "效率翻八倍",
+      "sub": "深度实测Agent处理复杂任务",
+      "why_selected": "延续EP05爆款逻辑，将AI接管真实工作流与具体效率数据（8倍）结合，符合受众对硬核工具的期待。",
+      "image_prompt": "Ultra-modern minimalist software interface layout, code streams interacting with web browser windows, soft blue and gray tech lighting, cinematic depth of field.",
+      "script_30s": "这是我今天的Agent运行日志，14个网页后台，从抓取数据到自动回传，全部由智能体自主执行，我只负责喝咖啡。很多人问Agent到底能干嘛？它不是写个代码那么简单，而是理解你的业务逻辑。我这次实操踩了两个大坑，一是长表单填写的超时报错，二是验证码的识别中转。视频后半段，我会复盘这套工作流的真实部署逻辑，看完你就能把那堆机械的复制粘贴活儿彻底扔给AI。"
+    },
+    {
+      "index": 2,
+      "title": "实测300个爆款脚本，AI帮我揪出了自媒体流量下滑的底层逻辑",
+      "template": "fintech-bloomberg",
+      "line1": "爆款全拆解",
+      "line2": "流量真逻辑",
+      "sub": "真实数据驱动的选题优化指南",
+      "why_selected": "利用AI处理海量数据产生洞察，解决创作者最关心的流量痛点，且视觉风格切换为金融质感增加专业感。",
+      "image_prompt": "Professional data visualization dashboard, glowing neon bar charts and connection nodes, dark futuristic financial aesthetic, high resolution.",
+      "script_30s": "别再凭感觉写脚本了。我用AI喂进了全网300个百万粉丝账号的最新脚本，发现了一个真相：所谓的万能公式正在失效。数据显示，前3秒的视觉冲击力权重大于黄金50%。通过Agent自动抓取和语义分析，我整理出了这张流量避雷表。你会发现，那些你认为高级的运镜，在算法眼里可能毫无意义。今天不讲宏观趋势，只拿真实后台数据说话，看看AI是怎么拆解这些流量套路的。"
+    },
+    {
+      "index": 3,
+      "title": "别再盲目堆Agent了：实测3个逻辑死循环，带你避开自动化深坑",
+      "template": "tech-fredtalk",
+      "line1": "避坑实测录",
+      "line2": "逻辑死循环",
+      "sub": "拒绝概念空谈，只聊真实痛点",
+      "why_selected": "符合「真实踩坑复盘」偏好，通过反面案例（死循环）建立专业清醒的人设，避免油腻吹嘘。",
+      "image_prompt": "Close-up of complex mechanical gears interlocking with digital circuit overlays, abstract representation of a logic loop, moody industrial lighting.",
+      "script_30s": "Agent不是万灵药，这两天我连续跑崩了3套自动化流，得出了一个清醒的结论：别在逻辑死循环里死磕。很多开发者在搭建智能体时，最容易犯的错就是指令堆叠。实测发现，当任务节点超过5个，Agent的逻辑准确率会呈断崖式下跌。与其追求所谓的全自动化，不如做模块化的精准控制。这期视频，我会把这3个导致报错的深度大坑翻出来，告诉你为什么你的自动化工具总是在关键时刻掉链子。"
+    }
+  ]
+}
