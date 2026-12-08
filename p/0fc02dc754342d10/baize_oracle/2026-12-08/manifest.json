@@ -1,0 +1,157 @@
+{
+  "run_id": "s1-2026-12-08-baize_oracle-47965894613",
+  "client_id": "baize_oracle",
+  "brand_name": "白泽·Oracle",
+  "date": "2026-12-08",
+  "status": "PENDING_S1_REVIEW",
+  "dry_run": false,
+  "studio_root_rel": ".",
+  "voice_profile": "primary",
+  "voice_params": {
+    "model": "speech-02-hd",
+    "speed": 1.08,
+    "emotion": "",
+    "pitch": 0,
+    "max_pause_sec": 0.22
+  },
+  "selected_index": null,
+  "user_feedback": "",
+  "candidates": [
+    {
+      "index": 1,
+      "topic_type": "趋势快讯",
+      "title": "别给语音识别交智商税了：Cohere Transcribe 2 权重开源，实测精准度反超",
+      "template": "intel-light",
+      "line1": "语音识别",
+      "line2": "权重开源",
+      "sub": "Cohere 震撼发布 Transcribe 2",
+      "why_selected": "语音识别是 AI 自动化的核心基座，主流模型权重开源是改变行业成本结构的关键节点。",
+      "cover_hero": "topic_01/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_01/preview_30s.mp4",
+      "script_path": "topic_01/script_30s.txt",
+      "storyboard_path": "topic_01/storyboard_30s.md",
+      "timings_path": "topic_01/audio/word_timings.json",
+      "duration_s": 28.621,
+      "voice_profile": "primary",
+      "voice_params": {
+        "model": "speech-02-hd",
+        "speed": 1.08,
+        "emotion": "",
+        "pitch": 0,
+        "max_pause_sec": 0.22
+      },
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=intel-light | 类型=趋势快讯 | 动效=Remotion多段运镜+硬门禁]\n语音识别市场的平衡木彻底斜了，工业级方案直接下放。 | 0.25\nCohere发布了新模型，这款Transcribe 2，权重全部开源。 | 0.25\n这是硬核生产力。 | 0.25\n抗噪能力反超Whisper，即便环境极度嘈杂，识别也相当精准。 | 0.25\n处理过程确实丝滑，关键它不怎么吃显存，家用显卡就能跑出工业级效果。 | 0.25\n别再给昂贵的商业大厂交智商税了，赶紧去拉权重，这是每个人的必领利器。 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-08/topic_01/preview_30s.mp4",
+          "video_duration_s": 28.6,
+          "audio_duration_s": 28.621,
+          "delta_s": 0.021,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 6,
+          "passed_sentences": 6,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0539,
+          "max_cer_norm": 0.1475,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "topic_type": "痛点避坑",
+      "title": "你的云端还安全吗？HashiCorp 密钥失窃事件全复盘，Terraform 用户赶紧自查",
+      "template": "alert-terminal",
+      "line1": "密钥失窃",
+      "line2": "紧急自查",
+      "sub": "HashiCorp 发布密钥确认泄露",
+      "why_selected": "基础设施安全是自动化运维的命门，HashiCorp 密钥失窃可能导致严重的供应链攻击，属于高风险高关注题材。",
+      "cover_hero": "topic_02/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_02/preview_30s.mp4",
+      "script_path": "topic_02/script_30s.txt",
+      "storyboard_path": "topic_02/storyboard_30s.md",
+      "timings_path": "topic_02/audio/word_timings.json",
+      "duration_s": 27.733,
+      "voice_profile": "primary",
+      "voice_params": {
+        "model": "speech-02-hd",
+        "speed": 1.08,
+        "emotion": "",
+        "pitch": 0,
+        "max_pause_sec": 0.22
+      },
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=alert-terminal | 类型=痛点避坑 | 动效=Remotion多段运镜+硬门禁]\n云原生运维注意，HashiCorp 密钥失窃，这等于直接把大门钥匙交给了黑客。 | 0.25\n情况现在非常危急。 | 0.25\n还在拉旧版 Terraform，或者 Vault 镜像？你下的极有可能是带后门的，定时炸弹。 | 0.25\n官方签名在校验层已经不可信，现有的自动化流水线，现在必须重新更新指纹。 | 0.25\n别存侥幸心理，赶紧切断旧版引用，彻底检查你们环境里，每一个核心校验指标。 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-08/topic_02/preview_30s.mp4",
+          "video_duration_s": 27.666,
+          "audio_duration_s": 27.732,
+          "delta_s": 0.066,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 5,
+          "passed_sentences": 5,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.027,
+          "max_cer_norm": 0.0725,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "topic_type": "观点深度",
+      "title": "亚马逊“六页纸”神话正在崩塌：当 AI 开始写公文，公司的决策大脑就离死机不远了",
+      "template": "editorial-kinetic",
+      "line1": "亚马逊的",
+      "line2": "文档危机",
+      "sub": "当“写作文化”遭遇生成式 AI",
+      "why_selected": "亚马逊的写作文化是管理学经典，但在 AI 时代它变成了极佳的观察切口，揭示了工具滥用如何反噬核心决策能力。",
+      "cover_hero": "topic_03/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_03/preview_30s.mp4",
+      "script_path": "topic_03/script_30s.txt",
+      "storyboard_path": "topic_03/storyboard_30s.md",
+      "timings_path": "topic_03/audio/word_timings.json",
+      "duration_s": 27.234,
+      "voice_profile": "primary",
+      "voice_params": {
+        "model": "speech-02-hd",
+        "speed": 1.08,
+        "emotion": "",
+        "pitch": 0,
+        "max_pause_sec": 0.22
+      },
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=editorial-kinetic | 类型=观点深度 | 动效=Remotion多段运镜+硬门禁]\n亚马逊引以为傲的六页纸文化，如今正在经历一场严重的内部崩塌。 | 0.25\n当员工习惯用 AI 生成，逻辑严密实则空洞的文档，决策系统就开始迟钝。 | 0.25\n重点消失了。 | 0.25\n原本写文档是为逼你想透，AI 却成了挡箭牌，大家在用废话应付决策。 | 0.25\n一旦流程合规盖过大脑思考，AI 越会写，公司决策质量反而下降越快。 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-08/topic_03/preview_30s.mp4",
+          "video_duration_s": 27.2333,
+          "audio_duration_s": 27.214,
+          "delta_s": 0.0193,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 5,
+          "passed_sentences": 5,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0485,
+          "max_cer_norm": 0.1379,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-08T10:00:04.829159+08:00"
+}
