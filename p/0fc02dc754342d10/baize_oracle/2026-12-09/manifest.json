@@ -1,0 +1,157 @@
+{
+  "run_id": "s1-2026-12-09-baize_oracle-48208165546",
+  "client_id": "baize_oracle",
+  "brand_name": "白泽·Oracle",
+  "date": "2026-12-09",
+  "status": "PENDING_S1_REVIEW",
+  "dry_run": false,
+  "studio_root_rel": ".",
+  "voice_profile": "primary",
+  "voice_params": {
+    "model": "speech-02-hd",
+    "speed": 1.08,
+    "emotion": "",
+    "pitch": 0,
+    "max_pause_sec": 0.22
+  },
+  "selected_index": null,
+  "user_feedback": "",
+  "candidates": [
+    {
+      "index": 1,
+      "topic_type": "趋势快讯",
+      "title": "别再给高价Agent交钱了：GitHub Copilot Fusion实测，成本砍掉三分之二",
+      "template": "intel-light",
+      "line1": "算力成本",
+      "line2": "直降七成",
+      "sub": "GitHub Fusion架构底层拆解",
+      "why_selected": "GitHub 官方重磅更新，直击 AI 开发者对算力成本的痛点，具备高点击潜力。",
+      "cover_hero": "topic_01/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_01/preview_30s.mp4",
+      "script_path": "topic_01/script_30s.txt",
+      "storyboard_path": "topic_01/storyboard_30s.md",
+      "timings_path": "topic_01/audio/word_timings.json",
+      "duration_s": 32.222,
+      "voice_profile": "primary",
+      "voice_params": {
+        "model": "speech-02-hd",
+        "speed": 1.08,
+        "emotion": "",
+        "pitch": 0,
+        "max_pause_sec": 0.22
+      },
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=intel-light | 类型=趋势快讯 | 动效=Remotion多段运镜+硬门禁]\nGitHub 刚刚发布的，Copilot Fusion 确实有点狠，它在编程 Agent 跑分里拿了第一，但成本竟然只有同类产品的，三分之一。 | 0.25\n你有没有发现，现在的 Agent 市场溢价太高，很多工具还在靠信息差，赚你的订阅费。 | 0.25\n咱们把账算清楚，Fusion 的核心其实是，把推理任务做了瘦身，让普通模型也能跑出高端性能。 | 0.25\n与其继续给昂贵的算力账单充钱，不如关注这种靠架构优化实现，的提效，这才是开发者该看的硬实力。 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-09/topic_01/preview_30s.mp4",
+          "video_duration_s": 32.1333,
+          "audio_duration_s": 32.222,
+          "delta_s": 0.0887,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 4,
+          "passed_sentences": 4,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0271,
+          "max_cer_norm": 0.056,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "topic_type": "痛点避坑",
+      "title": "实测3天颗粒无收：避开AI编程Agent的逻辑黑洞，这9个可靠开发模式建议收藏",
+      "template": "alert-terminal",
+      "line1": "编程助手",
+      "line2": "集体罢工",
+      "sub": "Deepsense 发布的 9 种避坑模式",
+      "why_selected": "针对开发者在使用 AI Agent 时普遍遇到的“不记录日志、逻辑死循环”痛点，提供具体解决方案。",
+      "cover_hero": "topic_02/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_02/preview_30s.mp4",
+      "script_path": "topic_02/script_30s.txt",
+      "storyboard_path": "topic_02/storyboard_30s.md",
+      "timings_path": "topic_02/audio/word_timings.json",
+      "duration_s": 27.996,
+      "voice_profile": "primary",
+      "voice_params": {
+        "model": "speech-02-hd",
+        "speed": 1.08,
+        "emotion": "",
+        "pitch": 0,
+        "max_pause_sec": 0.22
+      },
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=alert-terminal | 类型=痛点避坑 | 动效=Remotion多段运镜+硬门禁]\n很多人最近在抱怨，AI 编程总掉链子，连报错日志都记不全，简直就是没记性的临时工。 | 0.25\nDeepSense 团队，最近深度拆解了，Agent 核心模式，带大家避开那些坑人的逻辑黑洞。 | 0.25\n根本原因是概率模型没逻辑，任务一锅端还不加监控，它就在死循环里疯狂烧钱。 | 0.25\n我把九个可靠开发模式整理好了，以后搭工作流，必须强制加上这几道防失控门禁。 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-09/topic_02/preview_30s.mp4",
+          "video_duration_s": 27.933,
+          "audio_duration_s": 27.996,
+          "delta_s": 0.063,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 4,
+          "passed_sentences": 4,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0507,
+          "max_cer_norm": 0.0833,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "topic_type": "观点深度",
+      "title": "当AI比你更懂怎么说服你：解析超人类说服力的暗面，这才是算法最可怕的武器",
+      "template": "editorial-kinetic",
+      "line1": "算法说服",
+      "line2": "正在降临",
+      "sub": "Forethought 关于 AI Persuasion 的预警",
+      "why_selected": "探讨 AI 的深层社会影响，视角独特且带有警示意义，符合账号的“深度清醒”人设。",
+      "cover_hero": "topic_03/covers/cover_3x4_hero.jpg",
+      "preview_video": "topic_03/preview_30s.mp4",
+      "script_path": "topic_03/script_30s.txt",
+      "storyboard_path": "topic_03/storyboard_30s.md",
+      "timings_path": "topic_03/audio/word_timings.json",
+      "duration_s": 26.924,
+      "voice_profile": "primary",
+      "voice_params": {
+        "model": "speech-02-hd",
+        "speed": 1.08,
+        "emotion": "",
+        "pitch": 0,
+        "max_pause_sec": 0.22
+      },
+      "script_preview": "[01 开场与核心拆解]\n[VISUAL: 模板=editorial-kinetic | 类型=观点深度 | 动效=Remotion多段运镜+硬门禁]\n咱们总在担心人工智能会抢走饭碗。Persuasion 说服力。正悄悄接管咱们的行为决策。 | 0.25\n这种超级模型比亲友更懂认知弱点。它喂给你各种观点。根本察觉不出其中诱导。 | 0.25\nForethought 研究。深度揭示这种极其不对称心理博弈。 | 0.25\n这种博弈极其危险啊。 | 0.25\n当算法开始主动引导咱们思维逻辑。咱们正失去这极其宝贵的思考主权。 | 0.25\n",
+      "qa": {
+        "stillness_exit": 0,
+        "av_sync": {
+          "video_path": "/home/runner/work/daily-intel-brief/daily-intel-brief/clients/baize_oracle/runs/2026-12-09/topic_03/preview_30s.mp4",
+          "video_duration_s": 26.8667,
+          "audio_duration_s": 26.923,
+          "delta_s": 0.0563,
+          "tolerance_s": 0.15,
+          "pass": true
+        },
+        "whisper_cer": {
+          "total_sentences": 5,
+          "passed_sentences": 5,
+          "flagged_count": 0,
+          "avg_cer_norm": 0.0132,
+          "max_cer_norm": 0.0357,
+          "cer_threshold": 0.15,
+          "all_cer_pass": true
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-09T09:59:37.354158+08:00"
+}
